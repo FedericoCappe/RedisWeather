@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  # Definiamo il servizio per Redis
+  redis:
+    image: redis:8-alpine  # Usiamo un'immagine ufficiale e leggera di Redis
+    ports:
+      - "6379:6379"  # Mappiamo la porta 6379 del container a quella del tuo PC
